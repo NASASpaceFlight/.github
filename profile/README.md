@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185-525x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission</a></b>
+  <br>
+  <sub>Sat 28 Nov 2026 &middot; Eleanor Day</sub>
+  <br><br>
+  <sub>On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/">Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut</a></b>
@@ -73,16 +83,6 @@
   <sub>Thu 26 Nov 2026 &middot; Ryan Caton and Chris Bergin</sub>
   <br><br>
   <sub>The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-112426/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/09/Nov.-3-2023-Falcon-9-Starlink-6-26-Streak-Shot-566x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-112426/">Launch Preview: Russian, Chinese, and SpaceX rockets to launch space station missions</a></b>
-  <br>
-  <sub>Wed 25 Nov 2026 &middot; Joe Kangas</sub>
-  <br><br>
-  <sub>Ten rockets are set to launch over the next week, with three visiting two different…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 28 Nov 2026 at 17:48 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 28 Nov 2026 at 21:49 UTC</sub></p>
 <!-- updated:end -->
