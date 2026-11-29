@@ -97,23 +97,6 @@
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/7076">CRS NG-25</a></b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-40, Cape Canaveral SFS, Florida, USA</sub>
-  <br>
-  <sub><b>Sun 29 Nov 2026</b> &middot; 15:47 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=wp27QzrSj1s">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Preview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8336">USSF-380</a></b>
   <br>
   <sub>SpaceX &middot; Falcon 9 Block 5</sub>
@@ -143,6 +126,23 @@
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kuaizhou_11.webp" alt="Kuaizhou 11" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8459">Unknown Payload</a></b>
+  <br>
+  <sub>ExPace Technology Corporation &middot; Kuaizhou 11</sub>
+  <br>
+  <sub>Site 95A, Jiuquan Satellite Launch Center, China</sub>
+  <br>
+  <sub><b>Wed 2 Dec 2026</b> &middot; 11:55 UTC &middot; window 11:48&ndash;12:33 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 06:17 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 15:48 UTC</sub></p>
 <!-- updated:end -->
