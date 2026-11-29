@@ -58,11 +58,11 @@
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission</a></b>
   <br>
   <sub>Sat 28 Nov 2026 &middot; Eleanor Day</sub>
   <br><br>
-  <sub>On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…</sub>
+  <sub>On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply…</sub>
 </td>
 </tr>
 <tr>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 15:48 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 16:20 UTC</sub></p>
 <!-- updated:end -->
