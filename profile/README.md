@@ -114,23 +114,6 @@
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8336">USSF-380</a></b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Sun 29 Nov 2026</b> &middot; 08:26 UTC &middot; window 04:39&ndash;08:39 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=CLULlErcxF4">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-112426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/7076">CRS NG-25</a></b>
   <br>
   <sub>SpaceX &middot; Falcon 9 Block 5</sub>
@@ -143,6 +126,23 @@
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
   <sub><a href="https://www.youtube.com/watch?v=wp27QzrSj1s">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-112426/">Preview</a></sub>
+</td>
+</tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8336">USSF-380</a></b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <br>
+  <sub><b>Mon 30 Nov 2026</b> &middot; 02:26 UTC &middot; window 02:26&ndash;06:26 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.youtube.com/watch?v=CLULlErcxF4">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-112426/">Preview</a></sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 28 Nov 2026 at 23:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 01:49 UTC</sub></p>
 <!-- updated:end -->
