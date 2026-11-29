@@ -56,7 +56,7 @@
 <!-- articles:start -->
 <table>
 <tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185-525x350.jpeg" alt="" width="200"></a></td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 16:20 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 29 Nov 2026 at 16:35 UTC</sub></p>
 <!-- updated:end -->
