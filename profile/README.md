@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706-525x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week</a></b>
+  <br>
+  <sub>Mon 30 Nov 2026 &middot; Justin Davenport</sub>
+  <br><br>
+  <sub>As 2026 draws toward its final month, this week features a relatively light menu of…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791-546x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/">Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy</a></b>
@@ -75,16 +85,6 @@
   <sub>On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply…</sub>
 </td>
 </tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C-525x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/">Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut</a></b>
-  <br>
-  <sub>Fri 27 Nov 2026 &middot; Eleanor Day</sub>
-  <br><br>
-  <sub>Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival…</sub>
-</td>
-</tr>
 </table>
 <!-- articles:end -->
 
@@ -97,7 +97,7 @@
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
 <td valign="middle">
-  <b>Unknown Payload</b>
+  <b><a href="https://nextspaceflight.com/launches/details/8471">Unknown Payload</a></b>
   <br>
   <sub>CAS Space &middot; Kinetica 1</sub>
   <br>
@@ -107,6 +107,8 @@
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
 <tr>
@@ -123,13 +125,13 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-11092026/">Preview</a></sub>
+  <sub><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b>NROL-132</b>
+  <b><a href="https://nextspaceflight.com/launches/details/8476">NROL-132</a></b>
   <br>
   <sub>SpaceX &middot; Falcon 9 Block 5</sub>
   <br>
@@ -140,7 +142,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.spacex.com/launches/nrol132">Watch</a></sub>
+  <sub><a href="https://www.spacex.com/launches/nrol132">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
 </table>
@@ -157,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 30 Nov 2026 at 19:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 30 Nov 2026 at 21:35 UTC</sub></p>
 <!-- updated:end -->
