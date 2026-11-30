@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791-546x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/">Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy</a></b>
+  <br>
+  <sub>Mon 30 Nov 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission</a></b>
@@ -73,16 +83,6 @@
   <sub>Fri 27 Nov 2026 &middot; Eleanor Day</sub>
   <br><br>
   <sub>Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-26-22-31-56-812-626x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/">FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040</a></b>
-  <br>
-  <sub>Thu 26 Nov 2026 &middot; Ryan Caton and Chris Bergin</sub>
-  <br><br>
-  <sub>The Federal Communications Commission has authorized SpaceX to deploy a constellation of up to 1…</sub>
 </td>
 </tr>
 </table>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 30 Nov 2026 at 04:28 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 30 Nov 2026 at 13:12 UTC</sub></p>
 <!-- updated:end -->
