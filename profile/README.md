@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8471">Unknown Payload</a></b>
-  <br>
-  <sub>CAS Space &middot; Kinetica 1</sub>
-  <br>
-  <sub>South China Sea (launch location 4), Haiyang Oriental Spaceport, China</sub>
-  <br>
-  <sub><b>Tue 1 Dec 2026</b> &middot; 01:45 UTC &middot; window 01:38&ndash;02:03 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kuaizhou_11.webp" alt="Kuaizhou 11" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8459">Unknown Payload</a></b>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.spacex.com/launches/nrol132">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/7369">CHORUS &amp; Others</a></b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-40, Cape Canaveral SFS, Florida, USA</sub>
+  <br>
+  <sub><b>Fri 4 Dec 2026</b> &middot; 12:55 UTC &middot; window 12:55&ndash;13:24 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/mdachorus">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 1 Dec 2026 at 01:11 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 1 Dec 2026 at 02:45 UTC</sub></p>
 <!-- updated:end -->
