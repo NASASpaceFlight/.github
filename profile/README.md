@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1-621x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/">Starship V3 build and test timelines point toward rapid cadence</a></b>
+  <br>
+  <sub>Tue 1 Dec 2026 &middot; Joe Kangas</sub>
+  <br><br>
+  <sub>With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week</a></b>
@@ -73,16 +83,6 @@
   <sub>Mon 30 Nov 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/">Falcon 9 launches Cygnus XL to ISS on CRS NG-25 mission</a></b>
-  <br>
-  <sub>Sat 28 Nov 2026 &middot; Eleanor Day</sub>
-  <br><br>
-  <sub>On Nov. 29, a SpaceX Falcon 9 rocket lofted Northrop Grumman’s Cygnus XL cargo resupply…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 1 Dec 2026 at 02:45 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 1 Dec 2026 at 15:53 UTC</sub></p>
 <!-- updated:end -->
