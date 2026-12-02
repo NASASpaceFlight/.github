@@ -108,7 +108,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.spacex.com/launches/mdachorus">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
+  <sub><a href="https://www.youtube.com/watch?v=95gIKH_Bk4A">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
 <tr>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 15:28 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 17:49 UTC</sub></p>
 <!-- updated:end -->
