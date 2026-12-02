@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55682528119_fa1e7a85a0_o-623x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/">Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals</a></b>
+  <br>
+  <sub>Wed 2 Dec 2026 &middot; Eleanor Day</sub>
+  <br><br>
+  <sub>This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369-627x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/">Latitude advances Zephyr second stage from factory to test stand</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 1 Dec 2026 &middot; Joe Kangas</sub>
   <br><br>
   <sub>With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706-525x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week</a></b>
-  <br>
-  <sub>Mon 30 Nov 2026 &middot; Justin Davenport</sub>
-  <br><br>
-  <sub>As 2026 draws toward its final month, this week features a relatively light menu of…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 21:51 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 22:39 UTC</sub></p>
 <!-- updated:end -->
