@@ -95,6 +95,21 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/soyuz_2.1b.webp" alt="Soyuz 2.1b" width="88"></td>
+<td valign="middle">
+  <b>16 x Rassvet-3</b>
+  <br>
+  <sub>Roscosmos &middot; Soyuz 2.1b</sub>
+  <br>
+  <sub>Unknown Pad, Plesetsk Cosmodrome, Russia</sub>
+  <br>
+  <sub><b>Wed 2 Dec 2026</b> &middot; 21:00 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
+<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/7369">CHORUS &amp; Others</a></b>
@@ -128,21 +143,6 @@
   <sub><a href="https://www.spacex.com/launches/nrol132">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
 </td>
 </tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
-  <b>OneWeb #21</b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Sun 6 Dec 2026</b> &middot; 15:44 UTC &middot; window 15:44&ndash;16:48 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
 </table>
 
 <p align="center">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 19:40 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 20:31 UTC</sub></p>
 <!-- updated:end -->
