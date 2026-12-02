@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369-627x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/">Latitude advances Zephyr second stage from factory to test stand</a></b>
+  <br>
+  <sub>Wed 2 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1-621x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/">Starship V3 build and test timelines point toward rapid cadence</a></b>
@@ -73,16 +83,6 @@
   <sub>Mon 30 Nov 2026 &middot; Justin Davenport</sub>
   <br><br>
   <sub>As 2026 draws toward its final month, this week features a relatively light menu of…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791-546x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/">Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy</a></b>
-  <br>
-  <sub>Mon 30 Nov 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 20:31 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 2 Dec 2026 at 21:51 UTC</sub></p>
 <!-- updated:end -->
