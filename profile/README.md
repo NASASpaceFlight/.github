@@ -137,10 +137,12 @@
   <br>
   <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
   <br>
-  <sub><b>Sun 6 Dec 2026</b> &middot; 15:44 UTC &middot; window 15:44&ndash;16:48 UTC</sub>
+  <sub><b>Sun 6 Dec 2026</b> &middot; 15:54 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/oneweblaunch21">Watch</a></sub>
 </td>
 </tr>
 </table>
@@ -157,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 3 Dec 2026 at 17:51 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 3 Dec 2026 at 18:54 UTC</sub></p>
 <!-- updated:end -->
