@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326-622x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/">Europa Clipper completes flyby of Earth on way to Jupiter system</a></b>
+  <br>
+  <sub>Thu 3 Dec 2026 &middot; Justin Davenport</sub>
+  <br><br>
+  <sub>NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55682528119_fa1e7a85a0_o-623x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/">Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals</a></b>
@@ -73,16 +83,6 @@
   <sub>Wed 2 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1-621x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/">Starship V3 build and test timelines point toward rapid cadence</a></b>
-  <br>
-  <sub>Tue 1 Dec 2026 &middot; Joe Kangas</sub>
-  <br><br>
-  <sub>With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 3 Dec 2026 at 19:23 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 3 Dec 2026 at 21:11 UTC</sub></p>
 <!-- updated:end -->
