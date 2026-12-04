@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-622x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 set for static fire as Booster 24 preps for KSC</a></b>
+  <br>
+  <sub>Fri 4 Dec 2026 &middot; Ryan Weber</sub>
+  <br><br>
+  <sub>Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326-622x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/">Europa Clipper completes flyby of Earth on way to Jupiter system</a></b>
@@ -73,16 +83,6 @@
   <sub>Wed 2 Dec 2026 &middot; Eleanor Day</sub>
   <br><br>
   <sub>This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369-627x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/">Latitude advances Zephyr second stage from factory to test stand</a></b>
-  <br>
-  <sub>Wed 2 Dec 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>French small-launch startup Latitude has moved the second stage of its Zephyr rocket from the…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 4 Dec 2026 at 20:21 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 4 Dec 2026 at 21:09 UTC</sub></p>
 <!-- updated:end -->
