@@ -129,15 +129,15 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/LM12.webp" alt="Long March 12" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Long_March_4B_rocket.webp" alt="Long March 4B" width="88"></td>
 <td valign="middle">
-  <b>SatNet LEO Group TBD?</b>
+  <b>Unknown Payload</b>
   <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 12</sub>
+  <sub>China Aerospace Science and Technology Corporation &middot; Long March 4B</sub>
   <br>
-  <sub>Commercial LC-2, Wenchang Space Launch Site, China</sub>
+  <sub>Site 94 (SLS-2), Jiuquan Satellite Launch Center, China</sub>
   <br>
-  <sub><b>Thu 10 Dec 2026</b> &middot; 07:00 UTC &middot; window 07:00&ndash;10:00 UTC</sub>
+  <sub><b>Wed 9 Dec 2026</b> &middot; 23:25 UTC &middot; window 23:19&ndash;23:41 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 4 Dec 2026 at 13:11 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 4 Dec 2026 at 13:22 UTC</sub></p>
 <!-- updated:end -->
