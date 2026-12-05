@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175-589x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/">Blue Origin fires up first New Glenn GS2 on historic B-2 stand</a></b>
+  <br>
+  <sub>Sat 5 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-622x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 set for static fire as Booster 24 preps for KSC</a></b>
@@ -73,16 +83,6 @@
   <sub>Thu 3 Dec 2026 &middot; Justin Davenport</sub>
   <br><br>
   <sub>NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55682528119_fa1e7a85a0_o-623x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/">Expedition 75 completes iROSA power upgrades, oversees cargo vehicle arrivals</a></b>
-  <br>
-  <sub>Wed 2 Dec 2026 &middot; Eleanor Day</sub>
-  <br><br>
-  <sub>This week, Expedition 75 wrapped up a pivotal month aboard the International Space Station. Between…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 4 Dec 2026 at 21:09 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 5 Dec 2026 at 05:10 UTC</sub></p>
 <!-- updated:end -->
