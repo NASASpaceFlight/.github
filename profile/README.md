@@ -97,23 +97,6 @@
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8476">NROL-132</a></b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Sat 5 Dec 2026</b> &middot; 21:00 UTC &middot; window 19:48&ndash;22:48 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.spacex.com/launches/nrol132">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/11/launch-preview-113026/">Preview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
   <b>OneWeb #21</b>
   <br>
   <sub>SpaceX &middot; Falcon 9 Block 5</sub>
@@ -143,6 +126,21 @@
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/LM12.webp" alt="Long March 12" width="88"></td>
+<td valign="middle">
+  <b>SatNet LEO Group TBD?</b>
+  <br>
+  <sub>China Aerospace Science and Technology Corporation &middot; Long March 12</sub>
+  <br>
+  <sub>Commercial LC-2, Wenchang Space Launch Site, China</sub>
+  <br>
+  <sub><b>Thu 10 Dec 2026</b> &middot; 07:00 UTC &middot; window 07:00&ndash;10:00 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 5 Dec 2026 at 18:48 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 5 Dec 2026 at 21:09 UTC</sub></p>
 <!-- updated:end -->
