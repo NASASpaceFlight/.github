@@ -127,18 +127,20 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/LM12.webp" alt="Long March 12" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b>SatNet LEO Group TBD?</b>
+  <b>NROL-53</b>
   <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 12</sub>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
   <br>
-  <sub>Commercial LC-2, Wenchang Space Launch Site, China</sub>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
   <br>
-  <sub><b>Thu 10 Dec 2026</b> &middot; 07:00 UTC &middot; window 07:00&ndash;10:00 UTC</sub>
+  <sub><b>Thu 10 Dec 2026</b> &middot; 14:01 UTC &middot; window 14:01&ndash;15:21 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/nrol53">Watch</a></sub>
 </td>
 </tr>
 </table>
@@ -155,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 6 Dec 2026 at 13:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 7 Dec 2026 at 13:35 UTC</sub></p>
 <!-- updated:end -->
