@@ -66,13 +66,13 @@
 </td>
 </tr>
 <tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-622x350.jpg" alt="" width="200"></a></td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-07-15-00-31-721-547x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 set for static fire as Booster 24 preps for KSC</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 static fires as Booster 24 heads to Port</a></b>
   <br>
   <sub>Fri 4 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
-  <sub>Less than a month after Flight 15, SpaceX is slated to static-fire Ship 43 for…</sub>
+  <sub>Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16…</sub>
 </td>
 </tr>
 <tr>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 7 Dec 2026 at 13:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 7 Dec 2026 at 15:10 UTC</sub></p>
 <!-- updated:end -->
