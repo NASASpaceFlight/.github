@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908-540x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/">Aitech and APL join SR-1 Freedom ahead of NASA update</a></b>
+  <br>
+  <sub>Tue 8 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 8 Dec 2026 &middot; Haygen Warren</sub>
   <br><br>
   <sub>On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175-589x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/">Blue Origin fires up first New Glenn GS2 on historic B-2 stand</a></b>
-  <br>
-  <sub>Sat 5 Dec 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 22:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 22:49 UTC</sub></p>
 <!-- updated:end -->
