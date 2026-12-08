@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a></b>
+  <br>
+  <sub>Tue 8 Dec 2026 &middot; Eleanor Day</sub>
+  <br><br>
+  <sub>Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages-481x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/">NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope</a></b>
@@ -73,16 +83,6 @@
   <sub>Sat 5 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>Blue Origin has completed the first hotfire of a New Glenn second stage (GS2) at…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-07-15-00-31-721-547x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/">Ship 43 static fires as Booster 24 heads to Port</a></b>
-  <br>
-  <sub>Fri 4 Dec 2026 &middot; Ryan Weber</sub>
-  <br><br>
-  <sub>Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16…</sub>
 </td>
 </tr>
 </table>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 19:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 20:10 UTC</sub></p>
 <!-- updated:end -->
