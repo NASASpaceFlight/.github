@@ -21,7 +21,7 @@
 <td width="33.3%" align="center" valign="top">
   <a href="https://www.youtube.com/watch?v=mhJRzQsLZGg"><img src="https://i.ytimg.com/vi/mhJRzQsLZGg/maxresdefault.jpg" alt="Starbase Live" width="100%"></a>
   <br><br>
-  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-e5484d?style=flat-square" alt="Live" height="20">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20OFFLINE-6e7681?style=flat-square" alt="Offline" height="20">
   <br>
   <a href="https://www.youtube.com/watch?v=mhJRzQsLZGg"><b>Starbase Live</b></a>
   <br>
@@ -30,7 +30,7 @@
 <td width="33.3%" align="center" valign="top">
   <a href="https://www.youtube.com/watch?v=Jm8wRjD3xVA"><img src="https://i.ytimg.com/vi/Jm8wRjD3xVA/maxresdefault.jpg" alt="Space Coast Live" width="100%"></a>
   <br><br>
-  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-e5484d?style=flat-square" alt="Live" height="20">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20OFFLINE-6e7681?style=flat-square" alt="Offline" height="20">
   <br>
   <a href="https://www.youtube.com/watch?v=Jm8wRjD3xVA"><b>Space Coast Live</b></a>
   <br>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 02:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 14:22 UTC</sub></p>
 <!-- updated:end -->
