@@ -62,7 +62,7 @@
   <br>
   <sub>Tue 8 Dec 2026 &middot; Haygen Warren</sub>
   <br><br>
-  <sub>On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…</sub>
+  <sub>On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…</sub>
 </td>
 </tr>
 <tr>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 16:23 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 19:35 UTC</sub></p>
 <!-- updated:end -->
