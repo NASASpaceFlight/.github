@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages-481x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/">NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope</a></b>
+  <br>
+  <sub>Tue 8 Dec 2026 &middot; Haygen Warren</sub>
+  <br><br>
+  <sub>On Aug. 31, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175-589x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/">Blue Origin fires up first New Glenn GS2 on historic B-2 stand</a></b>
@@ -73,16 +83,6 @@
   <sub>Fri 4 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
   <sub>Less than a month after Flight 15, SpaceX has static-fired Ship 43 for Flight 16…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326-622x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/">Europa Clipper completes flyby of Earth on way to Jupiter system</a></b>
-  <br>
-  <sub>Thu 3 Dec 2026 &middot; Justin Davenport</sub>
-  <br><br>
-  <sub>NASA’s Europa Clipper planetary mission, launched in October 2024 from Florida, flew past Earth on…</sub>
 </td>
 </tr>
 </table>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 7 Dec 2026 at 16:11 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 8 Dec 2026 at 02:49 UTC</sub></p>
 <!-- updated:end -->
