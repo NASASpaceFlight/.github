@@ -129,20 +129,18 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Angara 1.2" width="88"></td>
 <td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
+  <b>Cosmos (Unknown Payload)</b>
   <br>
-  <sub>Rocket Lab &middot; Electron/Curie</sub>
+  <sub>Space Forces of the Russian Federation &middot; Angara 1.2</sub>
   <br>
-  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
+  <sub>Site 35/1, Plesetsk Cosmodrome, Russia</sub>
   <br>
-  <sub><b>Fri 11 Dec 2026</b> &middot; 13:15 UTC &middot; window 13:15&ndash;14:30 UTC</sub>
+  <sub><b>Fri 11 Dec 2026</b> &middot; 06:00 UTC &middot; window 06:00&ndash;21:00 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
 </td>
 </tr>
 </table>
@@ -159,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 12:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 13:13 UTC</sub></p>
 <!-- updated:end -->
