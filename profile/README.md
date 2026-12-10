@@ -95,7 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Long March 4B" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Long_March_4B_rocket.webp" alt="Long March 4B" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8481">Unknown Payload</a></b>
   <br>
@@ -112,7 +112,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Angara 1.2" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Angara_1.2.webp" alt="Angara 1.2" width="88"></td>
 <td valign="middle">
   <b>Cosmos (Unknown Payload)</b>
   <br>
@@ -127,7 +127,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 17:10 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 17:24 UTC</sub></p>
 <!-- updated:end -->
