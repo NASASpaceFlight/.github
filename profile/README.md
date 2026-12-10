@@ -129,7 +129,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Angara 1.2" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Angara_1.2.webp" alt="Angara 1.2" width="88"></td>
 <td valign="middle">
   <b>Cosmos (Unknown Payload)</b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 13:13 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 10 Dec 2026 at 13:51 UTC</sub></p>
 <!-- updated:end -->
