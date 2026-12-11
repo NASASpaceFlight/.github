@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Separation_of_Mercury_Magnetospheric_Orbiter-622x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/">BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities</a></b>
+  <br>
+  <sub>Fri 11 Dec 2026 &middot; Martijn Luinstra</sub>
+  <br><br>
+  <sub>Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337-514x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/">Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 8 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/11/9D6BE240-EBB1-4D29-B3DB-9954FCACD776-525x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Launch Preview: Falcon 9, CZ-4B, and Electron launches scheduled</a></b>
-  <br>
-  <sub>Tue 8 Dec 2026 &middot; Eleanor Day</sub>
-  <br><br>
-  <sub>Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…</sub>
 </td>
 </tr>
 </table>
@@ -127,7 +127,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 13:27 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 13:39 UTC</sub></p>
 <!-- updated:end -->
