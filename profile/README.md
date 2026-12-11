@@ -95,24 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Long_March_4B_rocket.webp" alt="Long March 4B" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8481">Unknown Payload</a></b>
-  <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 4B</sub>
-  <br>
-  <sub>LC-9, Taiyuan Satellite Launch Center, China</sub>
-  <br>
-  <sub><b>Fri 11 Dec 2026</b> &middot; 03:10 UTC &middot; window 03:03&ndash;03:31 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Angara 1.2" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Angara_1.2.webp" alt="Angara 1.2" width="88"></td>
 <td valign="middle">
   <b>Cosmos (Unknown Payload)</b>
   <br>
@@ -143,6 +126,23 @@
   <sub><a href="https://www.spacex.com/launches/nrol53">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
+  <br>
+  <sub>Rocket Lab &middot; Electron/Curie</sub>
+  <br>
+  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
+  <br>
+  <sub><b>Sat 12 Dec 2026</b> &middot; 12:45 UTC &middot; window 12:45&ndash;14:35 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 02:42 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 03:42 UTC</sub></p>
 <!-- updated:end -->
