@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337-514x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/">Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal</a></b>
+  <br>
+  <sub>Fri 11 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908-540x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/">Aitech and APL join SR-1 Freedom ahead of NASA update</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 8 Dec 2026 &middot; Eleanor Day</sub>
   <br><br>
   <sub>Six orbital launches are scheduled for the week of Dec. 7, headlined by a trio…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/romanfirstimages-481x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/roman-first-images/">NASA unveils breathtaking first images from the Nancy Grace Roman Space Telescope</a></b>
-  <br>
-  <sub>Tue 8 Dec 2026 &middot; Haygen Warren</sub>
-  <br><br>
-  <sub>On Aug. 30, NASA’s Nancy Grace Roman Space Telescope lifted off from the Kennedy Space…</sub>
 </td>
 </tr>
 </table>
@@ -112,7 +112,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Angara 1.2" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Angara_1.2.webp" alt="Angara 1.2" width="88"></td>
 <td valign="middle">
   <b>Cosmos (Unknown Payload)</b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 01:27 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 11 Dec 2026 at 01:54 UTC</sub></p>
 <!-- updated:end -->
