@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244-532x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/">Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC</a></b>
+  <br>
+  <sub>Sun 13 Dec 2026 &middot; Ryan Weber</sub>
+  <br><br>
+  <sub>SpaceX is pushing for Flight 16 to launch before the end of the year, with…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Separation_of_Mercury_Magnetospheric_Orbiter-622x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/">BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities</a></b>
@@ -73,16 +83,6 @@
   <sub>Fri 11 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-08-22-10-20-908-540x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/aitech-apl-sr-1-freedom-nasa-update/">Aitech and APL join SR-1 Freedom ahead of NASA update</a></b>
-  <br>
-  <sub>Tue 8 Dec 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>NASA’s nuclear-powered SR-1 Freedom mission is moving into hardware, with Aitech set to build the…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 13 Dec 2026 at 13:21 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 13 Dec 2026 at 13:35 UTC</sub></p>
 <!-- updated:end -->
