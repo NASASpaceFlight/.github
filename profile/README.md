@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8478">USSF-321</a></b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Mon 14 Dec 2026</b> &middot; 02:10 UTC &middot; window 00:11&ndash;04:11 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=xLMwPl33QMU">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/LM12.webp" alt="Long March 12" width="88"></td>
 <td valign="middle">
   <b>SatNet LEO Group TBD?</b>
@@ -127,7 +110,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
   <br>
@@ -141,6 +124,21 @@
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
   <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-120826/">Preview</a></sub>
+</td>
+</tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
+<td valign="middle">
+  <b>Unknown Payload</b>
+  <br>
+  <sub>CAS Space &middot; Kinetica 1</sub>
+  <br>
+  <sub>Yellow Sea (launch location 6), Haiyang Oriental Spaceport, China</sub>
+  <br>
+  <sub><b>Tue 15 Dec 2026</b> &middot; 03:15 UTC &middot; window 03:11&ndash;04:26 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
 </td>
 </tr>
 </table>
@@ -157,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 01:47 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 02:18 UTC</sub></p>
 <!-- updated:end -->
