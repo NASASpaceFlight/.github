@@ -110,7 +110,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
   <br>
@@ -127,15 +127,15 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/G6Dl9IabMAIKjDH.webp" alt="HASTE" width="88"></td>
 <td valign="middle">
-  <b>Unknown Payload</b>
+  <b>Blizzard</b>
   <br>
-  <sub>CAS Space &middot; Kinetica 1</sub>
+  <sub>Rocket Lab &middot; HASTE</sub>
   <br>
-  <sub>Yellow Sea (launch location 6), Haiyang Oriental Spaceport, China</sub>
+  <sub>Rocket Lab LC-2 (LP-0C), Wallops Flight Facility, Virginia, USA</sub>
   <br>
-  <sub><b>Tue 15 Dec 2026</b> &middot; 03:15 UTC &middot; window 03:11&ndash;04:26 UTC</sub>
+  <sub><b>Tue 15 Dec 2026</b> &middot; 17:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 02:43 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 02:54 UTC</sub></p>
 <!-- updated:end -->
