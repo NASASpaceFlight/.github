@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2-519x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a></b>
+  <br>
+  <sub>Mon 14 Dec 2026 &middot; Joe Kangas</sub>
+  <br><br>
+  <sub>Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244-532x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/">Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC</a></b>
@@ -75,16 +85,6 @@
   <sub>Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission…</sub>
 </td>
 </tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-10-23-21-32-337-514x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/">Relativity plans second Cape pad for Terran R alongside expanded Amazon Leo deal</a></b>
-  <br>
-  <sub>Fri 11 Dec 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>Relativity Space has secured a Right of Entry (ROE) from the US Space Force to…</sub>
-</td>
-</tr>
 </table>
 <!-- articles:end -->
 
@@ -97,7 +97,7 @@
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
 <td valign="middle">
-  <b>Unknown Payload</b>
+  <b><a href="https://nextspaceflight.com/launches/details/8487">Unknown Payload</a></b>
   <br>
   <sub>CAS Space &middot; Kinetica 1</sub>
   <br>
@@ -107,12 +107,14 @@
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/G6Dl9IabMAIKjDH.webp" alt="HASTE" width="88"></td>
 <td valign="middle">
-  <b>Blizzard</b>
+  <b><a href="https://nextspaceflight.com/launches/details/8484">Blizzard</a></b>
   <br>
   <sub>Rocket Lab &middot; HASTE</sub>
   <br>
@@ -122,12 +124,14 @@
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
 <tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
-  <b>USSF-491</b>
+  <b><a href="https://nextspaceflight.com/launches/details/8338">USSF-491</a></b>
   <br>
   <sub>SpaceX &middot; Falcon 9 Block 5</sub>
   <br>
@@ -138,7 +142,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.spacex.com/launches/ussf491">Watch</a></sub>
+  <sub><a href="https://www.spacex.com/launches/ussf491">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
 </table>
@@ -155,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 18:51 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 23:11 UTC</sub></p>
 <!-- updated:end -->
