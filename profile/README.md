@@ -95,21 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/G6Dl9IabMAIKjDH.webp" alt="HASTE" width="88"></td>
-<td valign="middle">
-  <b>Blizzard</b>
-  <br>
-  <sub>Rocket Lab &middot; HASTE</sub>
-  <br>
-  <sub>Rocket Lab LC-2 (LP-0C), Wallops Flight Facility, Virginia, USA</sub>
-  <br>
-  <sub><b>Tue 15 Dec 2026</b> &middot; 17:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kinetica-1_Rocket.webp" alt="Kinetica 1" width="88"></td>
 <td valign="middle">
   <b>Unknown Payload</b>
@@ -119,6 +104,21 @@
   <sub>Yellow Sea (launch location 6), Haiyang Oriental Spaceport, China</sub>
   <br>
   <sub><b>Wed 16 Dec 2026</b> &middot; 03:15 UTC &middot; window 03:11&ndash;04:26 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/G6Dl9IabMAIKjDH.webp" alt="HASTE" width="88"></td>
+<td valign="middle">
+  <b>Blizzard</b>
+  <br>
+  <sub>Rocket Lab &middot; HASTE</sub>
+  <br>
+  <sub>Rocket Lab LC-2 (LP-0C), Wallops Flight Facility, Virginia, USA</sub>
+  <br>
+  <sub><b>Wed 16 Dec 2026</b> &middot; 17:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 18:30 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 18:51 UTC</sub></p>
 <!-- updated:end -->
