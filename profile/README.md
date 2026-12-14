@@ -110,7 +110,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8174">BlackSky Gen-3 Mission 6</a></b>
   <br>
@@ -118,7 +118,7 @@
   <br>
   <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
   <br>
-  <sub><b>Mon 14 Dec 2026</b> &middot; 12:00 UTC &middot; window 11:45&ndash;14:35 UTC</sub>
+  <sub><b>Mon 14 Dec 2026</b> &middot; 12:15 UTC &middot; window 11:45&ndash;14:35 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 05:52 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 14 Dec 2026 at 07:03 UTC</sub></p>
 <!-- updated:end -->
