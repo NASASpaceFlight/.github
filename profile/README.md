@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3-525x350.png" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/">ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware</a></b>
+  <br>
+  <sub>Wed 16 Dec 2026 &middot; Martijn Luinstra</sub>
+  <br><br>
+  <sub>The European Space Agency (ESA) has received a political mandate to begin developing independent human…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2-519x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a></b>
@@ -73,16 +83,6 @@
   <sub>Sun 13 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
   <sub>SpaceX is pushing for Flight 16 to launch before the end of the year, with…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Separation_of_Mercury_Magnetospheric_Orbiter-622x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/bepicolombo-separation/">BepiColombo’s MPO and MMO successfully separate in Mercury orbit, prepare for commissioning activities</a></b>
-  <br>
-  <sub>Fri 11 Dec 2026 &middot; Martijn Luinstra</sub>
-  <br><br>
-  <sub>Following entry into orbit around Mercury last month, the two spacecraft of the BepiColombo mission…</sub>
 </td>
 </tr>
 </table>
@@ -112,7 +112,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 23:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 23:48 UTC</sub></p>
 <!-- updated:end -->
