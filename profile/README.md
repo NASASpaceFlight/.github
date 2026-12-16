@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/G6Dl9IabMAIKjDH.webp" alt="HASTE" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8484">Blizzard</a></b>
-  <br>
-  <sub>Rocket Lab &middot; HASTE</sub>
-  <br>
-  <sub>Rocket Lab LC-2 (LP-0C), Wallops Flight Facility, Virginia, USA</sub>
-  <br>
-  <sub><b>Wed 16 Dec 2026</b> &middot; 20:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Hold-ff9900?style=flat-square" alt="Hold" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8338">USSF-491</a></b>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.youtube.com/watch?v=hVEwA7QldlU">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/CZ-6A_SatNet_LEO_Group_05.webp" alt="Long March 6A" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8490">Unknown Payload</a></b>
+  <br>
+  <sub>China Aerospace Science and Technology Corporation &middot; Long March 6A</sub>
+  <br>
+  <sub>LC-9A, Taiyuan Satellite Launch Center, China</sub>
+  <br>
+  <sub><b>Fri 18 Dec 2026</b> &middot; 17:10 UTC &middot; window 17:04&ndash;17:25 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 20:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 20:49 UTC</sub></p>
 <!-- updated:end -->
