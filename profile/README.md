@@ -106,7 +106,7 @@
   <sub><b>Wed 16 Dec 2026</b> &middot; 17:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <img src="https://img.shields.io/badge/Hold-ff9900?style=flat-square" alt="Hold" height="20">
   <br>
   <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
@@ -129,7 +129,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 16:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 16:49 UTC</sub></p>
 <!-- updated:end -->
