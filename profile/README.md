@@ -103,7 +103,7 @@
   <br>
   <sub>Rocket Lab LC-2 (LP-0C), Wallops Flight Facility, Virginia, USA</sub>
   <br>
-  <sub><b>Wed 16 Dec 2026</b> &middot; 20:00 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
+  <sub><b>Wed 16 Dec 2026</b> &middot; 20:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 19:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 20:10 UTC</sub></p>
 <!-- updated:end -->
