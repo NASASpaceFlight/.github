@@ -106,7 +106,7 @@
   <sub><b>Wed 16 Dec 2026</b> &middot; 20:30 UTC &middot; window 17:30&ndash;23:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <img src="https://img.shields.io/badge/Hold-ff9900?style=flat-square" alt="Hold" height="20">
   <br>
   <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 20:10 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 16 Dec 2026 at 20:35 UTC</sub></p>
 <!-- updated:end -->
