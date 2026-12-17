@@ -76,7 +76,7 @@
 </td>
 </tr>
 <tr>
-<td width="220" align="center" valign="middle">&nbsp;</td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244-532x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/">Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC</a></b>
   <br>
@@ -95,7 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 16:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 16:49 UTC</sub></p>
 <!-- updated:end -->
