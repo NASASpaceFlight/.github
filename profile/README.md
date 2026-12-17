@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327-527x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/">Terran R hits major testing and Florida pad milestones ahead of 2027 debut</a></b>
+  <br>
+  <sub>Thu 17 Dec 2026 &middot; Eleanor Day</sub>
+  <br><br>
+  <sub>Relativity Space is closing out 2026 with its first Terran R booster mated in Long…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3-525x350.png" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/">ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware</a></b>
@@ -73,16 +83,6 @@
   <sub>Mon 14 Dec 2026 &middot; Joe Kangas</sub>
   <br><br>
   <sub>Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-13-13-20-00-244-532x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/flight-16-testing-booster-24-arrives-ksc/">Starship Flight 16 completes pre-flight testing as Booster 24 Arrives at KSC</a></b>
-  <br>
-  <sub>Sun 13 Dec 2026 &middot; Ryan Weber</sub>
-  <br><br>
-  <sub>SpaceX is pushing for Flight 16 to launch before the end of the year, with…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 19:07 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 20:19 UTC</sub></p>
 <!-- updated:end -->
