@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d-467x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/">Ariane 6 to launch MetOp-SGB1 weather satellite</a></b>
+  <br>
+  <sub>Thu 17 Dec 2026 &middot; William Graham</sub>
+  <br><br>
+  <sub>Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327-527x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/">Terran R hits major testing and Florida pad milestones ahead of 2027 debut</a></b>
@@ -75,16 +85,6 @@
   <sub>The European Space Agency (ESA) has received a political mandate to begin developing independent human…</sub>
 </td>
 </tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-2-519x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Launch Preview: Missions for SatNet, Starlink, and Amazon Leo scheduled during busy launch week</a></b>
-  <br>
-  <sub>Mon 14 Dec 2026 &middot; Joe Kangas</sub>
-  <br><br>
-  <sub>Ten orbital launches and one suborbital launch are scheduled for the week of Dec. 14,…</sub>
-</td>
-</tr>
 </table>
 <!-- articles:end -->
 
@@ -95,7 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 21:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 17 Dec 2026 at 22:34 UTC</sub></p>
 <!-- updated:end -->
