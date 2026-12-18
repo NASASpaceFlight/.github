@@ -108,7 +108,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.youtube.com/watch?v=y1ltvm3biZM">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
+  <sub><a href="https://www.spacex.com/launches/lf-04">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
 <tr>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 18:12 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 21:49 UTC</sub></p>
 <!-- updated:end -->
