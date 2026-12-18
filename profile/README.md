@@ -137,7 +137,7 @@
   <br>
   <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
   <br>
-  <sub><b>Sat 19 Dec 2026</b> &middot; 16:35 UTC &middot; window 16:35&ndash;20:35 UTC</sub>
+  <sub><b>Sun 20 Dec 2026</b> &middot; 20:45 UTC &middot; window 20:45&ndash;00:45 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 00:52 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 01:10 UTC</sub></p>
 <!-- updated:end -->
