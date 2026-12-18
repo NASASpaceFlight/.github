@@ -58,11 +58,11 @@
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d-467x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/">Ariane 6 to launch MetOp-SGB1 weather satellite</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/">Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite</a></b>
   <br>
   <sub>Thu 17 Dec 2026 &middot; William Graham</sub>
   <br><br>
-  <sub>Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket will launch EUMETSAT’s MetOp-SGB1…</sub>
+  <sub>Amidst a busy week for European spaceflight, Arianespace’s Ariane 6 rocket was due to launch…</sub>
 </td>
 </tr>
 <tr>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 00:43 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 00:52 UTC</sub></p>
 <!-- updated:end -->
