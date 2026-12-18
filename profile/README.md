@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/CZ-6A_SatNet_LEO_Group_05.webp" alt="Long March 6A" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8490">Unknown Payload</a></b>
-  <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 6A</sub>
-  <br>
-  <sub>LC-9A, Taiyuan Satellite Launch Center, China</sub>
-  <br>
-  <sub><b>Fri 18 Dec 2026</b> &middot; 17:10 UTC &middot; window 17:04&ndash;17:25 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8149">Amazon Leo (LF-04)</a></b>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.spacex.com/launches/sl-15-21">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Starship-Super Heavy v3" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8435">Starlink Group 31-3</a></b>
+  <br>
+  <sub>SpaceX &middot; Starship-Super Heavy v3</sub>
+  <br>
+  <sub>Pad 2, Starbase, Texas, USA</sub>
+  <br>
+  <sub><b>Sun 20 Dec 2026</b> &middot; 21:00 UTC &middot; window 21:00&ndash;22:15 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.youtube.com/watch?v=HP8cnsgYsn8">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 01:10 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 18:12 UTC</sub></p>
 <!-- updated:end -->
