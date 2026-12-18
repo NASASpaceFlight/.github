@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
-  <br>
-  <sub>Arianespace &middot; Ariane 62</sub>
-  <br>
-  <sub>ELA-4, Guiana Space Centre, French Guiana, France</sub>
-  <br>
-  <sub><b>Fri 18 Dec 2026</b> &middot; 00:37 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=hVEwA7QldlU">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/CZ-6A_SatNet_LEO_Group_05.webp" alt="Long March 6A" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8490">Unknown Payload</a></b>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.youtube.com/watch?v=y1ltvm3biZM">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8441">Starlink Group 15-21</a></b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <br>
+  <sub><b>Sat 19 Dec 2026</b> &middot; 16:35 UTC &middot; window 16:35&ndash;20:35 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/sl-15-21">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 00:24 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 18 Dec 2026 at 00:43 UTC</sub></p>
 <!-- updated:end -->
