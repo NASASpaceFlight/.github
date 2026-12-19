@@ -58,11 +58,11 @@
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead-622x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A</a></b>
   <br>
   <sub>Sat 19 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
-  <sub>SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…</sub>
+  <sub>SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship…</sub>
 </td>
 </tr>
 <tr>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 12:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 13:34 UTC</sub></p>
 <!-- updated:end -->
