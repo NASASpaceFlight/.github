@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead-622x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A</a></b>
+  <br>
+  <sub>Sat 19 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, as Booster…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-sentinel-1d-467x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/">Ariane 6 scrubs planned launch with MetOp-SGB1 weather satellite</a></b>
@@ -73,16 +83,6 @@
   <sub>Thu 17 Dec 2026 &middot; Eleanor Day</sub>
   <br><br>
   <sub>Relativity Space is closing out 2026 with its first Terran R booster mated in Long…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/10/Artist_s_impression_of_a_potential_European-led_orbital_station_2_3-525x350.png" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/esa-imm26/">ESA to develop crew transport in search of increased space autonomy, seeks new use for Gateway hardware</a></b>
-  <br>
-  <sub>Wed 16 Dec 2026 &middot; Martijn Luinstra</sub>
-  <br><br>
-  <sub>The European Space Agency (ESA) has received a political mandate to begin developing independent human…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 06:14 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 06:28 UTC</sub></p>
 <!-- updated:end -->
