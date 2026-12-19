@@ -103,7 +103,7 @@
   <br>
   <sub>SLC-40, Cape Canaveral SFS, Florida, USA</sub>
   <br>
-  <sub><b>Sat 19 Dec 2026</b> &middot; 09:19 UTC &middot; window 08:54&ndash;11:18 UTC</sub>
+  <sub><b>Sat 19 Dec 2026</b> &middot; 10:52 UTC &middot; window 08:54&ndash;11:18 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 08:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sat 19 Dec 2026 at 08:48 UTC</sub></p>
 <!-- updated:end -->
