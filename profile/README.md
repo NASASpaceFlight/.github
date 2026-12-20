@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118-530x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 set for launch with double catch attempt at Starbase</a></b>
+  <br>
+  <sub>Sun 20 Dec 2026 &middot; Ryan Weber</sub>
+  <br><br>
+  <sub>Following the historic catch of Ship 42 on Flight 15, SpaceX is preparing to launch…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead-622x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A</a></b>
@@ -73,16 +83,6 @@
   <sub>Thu 17 Dec 2026 &middot; William Graham</sub>
   <br><br>
   <sub>Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3327-527x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/terran-r-testing-florida-pad-milestones-2027/">Terran R hits major testing and Florida pad milestones ahead of 2027 debut</a></b>
-  <br>
-  <sub>Thu 17 Dec 2026 &middot; Eleanor Day</sub>
-  <br><br>
-  <sub>Relativity Space is closing out 2026 with its first Terran R booster mated in Long…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 02:12 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 04:20 UTC</sub></p>
 <!-- updated:end -->
