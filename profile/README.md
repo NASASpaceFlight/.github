@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8441">Starlink Group 15-21</a></b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Sun 20 Dec 2026</b> &middot; 20:59 UTC &middot; window 20:45&ndash;00:45 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.spacex.com/launches/sl-15-21">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Starship-Super Heavy v3" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8435">Starlink Group 31-3</a></b>
@@ -145,6 +128,21 @@
   <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kuaizhou_11.webp" alt="Kuaizhou 11" width="88"></td>
+<td valign="middle">
+  <b>Unknown Payload</b>
+  <br>
+  <sub>ExPace Technology Corporation &middot; Kuaizhou 11</sub>
+  <br>
+  <sub>Site 95A, Jiuquan Satellite Launch Center, China</sub>
+  <br>
+  <sub><b>Mon 21 Dec 2026</b> &middot; 18:35 UTC &middot; window 18:28&ndash;18:50 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 16:50 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 17:12 UTC</sub></p>
 <!-- updated:end -->
