@@ -103,7 +103,7 @@
   <br>
   <sub>Pad 2, Starbase, Texas, USA</sub>
   <br>
-  <sub><b>Sun 20 Dec 2026</b> &middot; 21:01 UTC &middot; window 21:00&ndash;22:15 UTC</sub>
+  <sub><b>Sun 20 Dec 2026</b> &middot; 21:10 UTC &middot; window 21:00&ndash;22:15 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 17:12 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 20:12 UTC</sub></p>
 <!-- updated:end -->
