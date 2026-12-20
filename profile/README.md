@@ -58,7 +58,7 @@
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118-530x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 set for launch with double catch attempt at Starbase</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 Scrubs First Attempt due to Ground Side Issue</a></b>
   <br>
   <sub>Sun 20 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 21:36 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 21:49 UTC</sub></p>
 <!-- updated:end -->
