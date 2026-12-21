@@ -58,7 +58,7 @@
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-21-04-11-37-688-542x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 Scrubs First Attempt due to Ground Side Issue</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 moving into attempt 2 following Ground Side Issue</a></b>
   <br>
   <sub>Sun 20 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
@@ -127,7 +127,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 11:20 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 12:13 UTC</sub></p>
 <!-- updated:end -->
