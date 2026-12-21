@@ -95,21 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kuaizhou_11.webp" alt="Kuaizhou 11" width="88"></td>
-<td valign="middle">
-  <b>Unknown Payload</b>
-  <br>
-  <sub>ExPace Technology Corporation &middot; Kuaizhou 11</sub>
-  <br>
-  <sub>Site 95A, Jiuquan Satellite Launch Center, China</sub>
-  <br>
-  <sub><b>Mon 21 Dec 2026</b> &middot; 18:35 UTC &middot; window 18:28&ndash;18:50 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Starship-Super Heavy v3" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8435">Starlink Group 31-3</a></b>
@@ -123,7 +108,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.youtube.com/watch?v=HP8cnsgYsn8">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Preview</a></sub>
+  <sub><a href="https://www.youtube.com/watch?v=Mx-Z-yyhORk">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Preview</a></sub>
 </td>
 </tr>
 <tr>
@@ -143,6 +128,21 @@
   <sub><a href="https://www.youtube.com/watch?v=mBuMJ2oDjbQ">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Electron_Photon.webp" alt="Electron/Photon" width="88"></td>
+<td valign="middle">
+  <b>LOX'd &amp; Loaded</b>
+  <br>
+  <sub>Rocket Lab &middot; Electron/Photon</sub>
+  <br>
+  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
+  <br>
+  <sub><b>Wed 23 Dec 2026</b> &middot; 01:45 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 19:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 20:09 UTC</sub></p>
 <!-- updated:end -->
