@@ -56,7 +56,7 @@
 <!-- articles:start -->
 <table>
 <tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-20-04-02-35-118-530x350.jpg" alt="" width="200"></a></td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-21-04-11-37-688-542x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 Scrubs First Attempt due to Ground Side Issue</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 03:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 04:25 UTC</sub></p>
 <!-- updated:end -->
