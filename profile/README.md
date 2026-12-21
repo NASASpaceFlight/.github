@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/CZ-8A_SatNet_LEO-14.webp" alt="Long March 8A" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8488">SatNet LEO Group TBD?</a></b>
-  <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 8A</sub>
-  <br>
-  <sub>Commercial LC-1, Wenchang Space Launch Site, China</sub>
-  <br>
-  <sub><b>Mon 21 Dec 2026</b> &middot; 00:40 UTC &middot; window 00:35&ndash;01:00 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Kuaizhou_11.webp" alt="Kuaizhou 11" width="88"></td>
 <td valign="middle">
   <b>Unknown Payload</b>
@@ -143,6 +126,23 @@
   <sub><a href="https://www.youtube.com/watch?v=HP8cnsgYsn8">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
+  <br>
+  <sub>Arianespace &middot; Ariane 62</sub>
+  <br>
+  <sub>ELA-4, Guiana Space Centre, French Guiana, France</sub>
+  <br>
+  <sub><b>Tue 22 Dec 2026</b> &middot; 00:36 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.youtube.com/watch?v=mBuMJ2oDjbQ">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 20 Dec 2026 at 22:36 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 21 Dec 2026 at 00:56 UTC</sub></p>
 <!-- updated:end -->
