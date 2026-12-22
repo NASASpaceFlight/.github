@@ -21,7 +21,7 @@
 <td width="33.3%" align="center" valign="top">
   <a href="https://www.youtube.com/watch?v=mhJRzQsLZGg"><img src="https://i.ytimg.com/vi/mhJRzQsLZGg/maxresdefault.jpg" alt="Starbase Live" width="100%"></a>
   <br><br>
-  <img src="https://img.shields.io/badge/%E2%97%8F%20OFFLINE-6e7681?style=flat-square" alt="Offline" height="20">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-e5484d?style=flat-square" alt="Live" height="20">
   <br>
   <a href="https://www.youtube.com/watch?v=mhJRzQsLZGg"><b>Starbase Live</b></a>
   <br>
@@ -30,7 +30,7 @@
 <td width="33.3%" align="center" valign="top">
   <a href="https://www.youtube.com/watch?v=Jm8wRjD3xVA"><img src="https://i.ytimg.com/vi/Jm8wRjD3xVA/maxresdefault.jpg" alt="Space Coast Live" width="100%"></a>
   <br><br>
-  <img src="https://img.shields.io/badge/%E2%97%8F%20OFFLINE-6e7681?style=flat-square" alt="Offline" height="20">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-e5484d?style=flat-square" alt="Live" height="20">
   <br>
   <a href="https://www.youtube.com/watch?v=Jm8wRjD3xVA"><b>Space Coast Live</b></a>
   <br>
@@ -39,7 +39,7 @@
 <td width="33.3%" align="center" valign="top">
   <a href="https://www.youtube.com/watch?v=cOmmvhDQ2HM"><img src="https://i.ytimg.com/vi/cOmmvhDQ2HM/maxresdefault.jpg" alt="McGregor Live" width="100%"></a>
   <br><br>
-  <img src="https://img.shields.io/badge/%E2%97%8F%20OFFLINE-6e7681?style=flat-square" alt="Offline" height="20">
+  <img src="https://img.shields.io/badge/%E2%97%8F%20LIVE-e5484d?style=flat-square" alt="Live" height="20">
   <br>
   <a href="https://www.youtube.com/watch?v=cOmmvhDQ2HM"><b>McGregor Live</b></a>
   <br>
@@ -55,6 +55,16 @@
 
 <!-- articles:start -->
 <table>
+<tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X-498x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship</a></b>
+  <br>
+  <sub>Tue 22 Dec 2026 &middot; Justin Davenport</sub>
+  <br><br>
+  <sub>In the next-to-last week of 2026, launch providers plan to launch from various sites in…</sub>
+</td>
+</tr>
 <tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k-525x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
@@ -73,16 +83,6 @@
   <sub>Sun 20 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
   <sub>SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead-622x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/">Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A</a></b>
-  <br>
-  <sub>Sat 19 Dec 2026 &middot; Chris Bergin</sub>
-  <br><br>
-  <sub>SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 23:08 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 23:19 UTC</sub></p>
 <!-- updated:end -->
