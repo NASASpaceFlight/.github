@@ -95,6 +95,21 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Soyuz_2.1b-Fregat-M.webp" alt="Soyuz 2.1b/Fregat-M" width="88"></td>
+<td valign="middle">
+  <b>Cosmos (Tundra n°7L?)</b>
+  <br>
+  <sub>Space Forces of the Russian Federation &middot; Soyuz 2.1b/Fregat-M</sub>
+  <br>
+  <sub>Unknown Pad, Plesetsk Cosmodrome, Russia</sub>
+  <br>
+  <sub><b>Tue 22 Dec 2026</b> &middot; 21:00 UTC &middot; window 21:00&ndash;09:00 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
+<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Electron_Photon.webp" alt="Electron/Photon" width="88"></td>
 <td valign="middle">
   <b>LOX'd &amp; Loaded</b>
@@ -126,21 +141,6 @@
   <sub><a href="https://www.spacex.com/launches/sl-15-21">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-121426/">Preview</a></sub>
 </td>
 </tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/LongMarch2C.webp" alt="Long March 2C" width="88"></td>
-<td valign="middle">
-  <b>Unknown Payload</b>
-  <br>
-  <sub>China Aerospace Science and Technology Corporation &middot; Long March 2C</sub>
-  <br>
-  <sub>LC-3, Xichang Satellite Launch Center, China</sub>
-  <br>
-  <sub><b>Thu 24 Dec 2026</b> &middot; 14:25 UTC &middot; window 14:21&ndash;14:46 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
 </table>
 
 <p align="center">
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 15:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 16:21 UTC</sub></p>
 <!-- updated:end -->
