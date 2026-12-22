@@ -66,13 +66,13 @@
 </td>
 </tr>
 <tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-21-23-11-41-896-582x350.jpg" alt="" width="200"></a></td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-22-21-50-34-380-500x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 launches and completes first V3 Booster catch</a></b>
+  <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 conducts first double catch mission</a></b>
   <br>
   <sub>Sun 20 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
-  <sub>SpaceX has launched Starship Flight 16 from Starbase Pad 2, catching Booster 23 with the…</sub>
+  <sub>SpaceX has made spaceflight history on Starship Flight 16, catching both Super Heavy Booster 23…</sub>
 </td>
 </tr>
 <tr>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 21:08 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 22:08 UTC</sub></p>
 <!-- updated:end -->
