@@ -95,7 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 11:08 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 12:27 UTC</sub></p>
 <!-- updated:end -->
