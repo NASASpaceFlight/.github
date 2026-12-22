@@ -116,7 +116,7 @@
   <br>
   <sub>Rocket Lab &middot; Electron/Photon</sub>
   <br>
-  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
+  <sub>Rocket Lab LC-1B, Māhia Peninsula, New Zealand</sub>
   <br>
   <sub><b>Wed 23 Dec 2026</b> &middot; 01:45 UTC</sub>
 </td>
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 16:21 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 20:09 UTC</sub></p>
 <!-- updated:end -->
