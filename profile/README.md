@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k-525x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/">International Space Station down to one coolant loop after failure</a></b>
+  <br>
+  <sub>Tue 22 Dec 2026 &middot; Justin Davenport</sub>
+  <br><br>
+  <sub>The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-21-23-11-41-896-582x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/">Starship Flight 16 launches and completes first V3 Booster catch</a></b>
@@ -75,16 +85,6 @@
   <sub>SpaceX has two Super Heavy boosters standing on launch mounts on two coasts, with Starship…</sub>
 </td>
 </tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/ariane-6-metop-622x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/">Weather further delays Ariane 6 launch with MetOp-SGB1</a></b>
-  <br>
-  <sub>Thu 17 Dec 2026 &middot; William Graham</sub>
-  <br><br>
-  <sub>Arianespace’s Ariane 6 launch with EUMETSAT’s MetOp-SGB1 weather satellite has been delayed until at least…</sub>
-</td>
-</tr>
 </table>
 <!-- articles:end -->
 
@@ -95,7 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Ariane%2062.webp" alt="Ariane 62" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Ariane 62" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/2968">METOP-SG B1</a></b>
   <br>
@@ -127,7 +127,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Falcon_9_Block_5.webp" alt="Falcon 9 Block 5" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8441">Starlink Group 15-21</a></b>
   <br>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 05:21 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 22 Dec 2026 at 05:35 UTC</sub></p>
 <!-- updated:end -->
