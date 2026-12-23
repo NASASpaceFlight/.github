@@ -95,21 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Soyuz_2.1b-Fregat-M.webp" alt="Soyuz 2.1b/Fregat-M" width="88"></td>
-<td valign="middle">
-  <b>Cosmos (Tundra n°7L?)</b>
-  <br>
-  <sub>Space Forces of the Russian Federation &middot; Soyuz 2.1b/Fregat-M</sub>
-  <br>
-  <sub>Unknown Pad, Plesetsk Cosmodrome, Russia</sub>
-  <br>
-  <sub><b>Tue 22 Dec 2026</b> &middot; 21:00 UTC &middot; window 21:00&ndash;09:00 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8441">Starlink Group 15-21</a></b>
@@ -143,6 +128,23 @@
   <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8175">BlackSky Gen-3 Mission 7</a></b>
+  <br>
+  <sub>Rocket Lab &middot; Electron/Curie</sub>
+  <br>
+  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
+  <br>
+  <sub><b>Sat 26 Dec 2026</b> &middot; 05:15 UTC &middot; window 05:15&ndash;15:00 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -157,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Wed 23 Dec 2026 at 05:48 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 23 Dec 2026 at 14:35 UTC</sub></p>
 <!-- updated:end -->
