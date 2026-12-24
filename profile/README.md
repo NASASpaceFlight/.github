@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C-622x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/">NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration</a></b>
+  <br>
+  <sub>Thu 24 Dec 2026 &middot; Justin Davenport</sub>
+  <br><br>
+  <sub>To cap off 2026, a year that has seen significant changes to NASA’s human exploration…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-23-22-33-47-937-453x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/">Humanity now has its first Fully Recoverable Rocket</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 22 Dec 2026 &middot; Justin Davenport</sub>
   <br><br>
   <sub>In the next-to-last week of 2026, launch providers plan to launch from various sites in…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/55504634643_d04a4efcc1_k-525x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/">International Space Station down to one coolant loop after failure</a></b>
-  <br>
-  <sub>Tue 22 Dec 2026 &middot; Justin Davenport</sub>
-  <br><br>
-  <sub>The International Space Station (ISS) lost one of its two coolant loops on Monday, Dec.…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 24 Dec 2026 at 20:09 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 24 Dec 2026 at 20:35 UTC</sub></p>
 <!-- updated:end -->
