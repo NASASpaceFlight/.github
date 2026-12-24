@@ -62,7 +62,7 @@
   <br>
   <sub>Thu 24 Dec 2026 &middot; Justin Davenport</sub>
   <br><br>
-  <sub>To cap off 2026, a year that has seen significant changes to NASA’s human exploration…</sub>
+  <sub>To cap off 2026, a year that brought significant changes to NASA’s human exploration plans…</sub>
 </td>
 </tr>
 <tr>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 24 Dec 2026 at 20:35 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 24 Dec 2026 at 21:08 UTC</sub></p>
 <!-- updated:end -->
