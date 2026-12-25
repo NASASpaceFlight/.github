@@ -129,7 +129,7 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Jielong-3.webp" alt="Jielong 3" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Jielong 3" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8496">Geely Constellation Group 07?</a></b>
   <br>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Fri 25 Dec 2026 at 05:20 UTC</sub></p>
+<p align="center"><sub>Last Updated: Fri 25 Dec 2026 at 05:48 UTC</sub></p>
 <!-- updated:end -->
