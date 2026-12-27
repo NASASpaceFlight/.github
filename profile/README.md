@@ -108,7 +108,7 @@
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
   <br>
-  <sub><a href="https://www.youtube.com/watch?v=Y4-I-_FLO8w">Watch</a></sub>
+  <sub><a href="https://www.youtube.com/watch?v=bWJNVIyAQ1U">Watch</a></sub>
 </td>
 </tr>
 <tr>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 14:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 15:08 UTC</sub></p>
 <!-- updated:end -->
