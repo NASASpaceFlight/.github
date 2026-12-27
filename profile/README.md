@@ -103,7 +103,7 @@
   <br>
   <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
   <br>
-  <sub><b>Sun 27 Dec 2026</b> &middot; 12:15 UTC &middot; window 12:15&ndash;15:00 UTC</sub>
+  <sub><b>Sun 27 Dec 2026</b> &middot; 12:45 UTC &middot; window 12:15&ndash;15:00 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 06:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 07:09 UTC</sub></p>
 <!-- updated:end -->
