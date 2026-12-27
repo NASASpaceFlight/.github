@@ -95,24 +95,7 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Jielong-3.webp" alt="Jielong 3" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8496">Geely Constellation Group 07?</a></b>
-  <br>
-  <sub>China Long March Rocket Corporation Ltd. &middot; Jielong 3</sub>
-  <br>
-  <sub>Haiyang offshore launch location, Haiyang Oriental Spaceport, China</sub>
-  <br>
-  <sub><b>Sun 27 Dec 2026</b> &middot; 00:50 UTC &middot; window 00:41&ndash;01:02 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/55131470023_afc60f2678_o.webp" alt="Electron/Curie" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8175">BlackSky Gen-3 Mission 7</a></b>
   <br>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.youtube.com/watch?v=Y4-I-_FLO8w">Watch</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8340">USSF-494</a></b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <br>
+  <sub><b>Wed 30 Dec 2026</b> &middot; 01:20 UTC &middot; window 01:20&ndash;05:20 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/ussf494">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 00:47 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 01:10 UTC</sub></p>
 <!-- updated:end -->
