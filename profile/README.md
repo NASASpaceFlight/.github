@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Electron/Curie" width="88"></td>
-<td valign="middle">
-  <b><a href="https://nextspaceflight.com/launches/details/8175">BlackSky Gen-3 Mission 7</a></b>
-  <br>
-  <sub>Rocket Lab &middot; Electron/Curie</sub>
-  <br>
-  <sub>Unknown Pad, Māhia Peninsula, New Zealand</sub>
-  <br>
-  <sub><b>Sun 27 Dec 2026</b> &middot; 12:45 UTC &middot; window 12:15&ndash;15:00 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Vega-C.webp" alt="Vega C" width="88"></td>
 <td valign="middle">
   <b>IRIDE-NIMBUS-SAR 1 to 6</b>
@@ -145,6 +128,23 @@
   <sub><a href="https://www.spacex.com/launches/ussf494">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b>Starlink Group 15-19</b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <br>
+  <sub><b>Sat 2 Jan 2027</b> &middot; 17:38 UTC &middot; window 17:38&ndash;21:38 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/sl-15-19">Watch</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 13:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 14:08 UTC</sub></p>
 <!-- updated:end -->
