@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-630x343.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/">Avio’s Vega C launches all-Italian radar constellation</a></b>
+  <br>
+  <sub>Mon 28 Dec 2026 &middot; Martin Smith</sub>
+  <br><br>
+  <sub>Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753-481x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/">SLS Short Stack primed for 39B testing ahead of Artemis III</a></b>
@@ -73,16 +83,6 @@
   <sub>Thu 24 Dec 2026 &middot; Justin Davenport</sub>
   <br><br>
   <sub>To cap off 2026, a year that brought significant changes to NASA’s human exploration plans…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-23-22-33-47-937-453x350.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/">Humanity now has its first Fully Recoverable Rocket</a></b>
-  <br>
-  <sub>Wed 23 Dec 2026 &middot; Ryan Weber</sub>
-  <br><br>
-  <sub>SpaceX has done something no one else has: brought back all stages of an orbital-class…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 09:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 16:49 UTC</sub></p>
 <!-- updated:end -->
