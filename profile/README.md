@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753-481x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/">SLS Short Stack primed for 39B testing ahead of Artemis III</a></b>
+  <br>
+  <sub>Mon 28 Dec 2026 &middot; Chris Bergin</sub>
+  <br><br>
+  <sub>NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C-622x350.jpeg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/">NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration</a></b>
@@ -73,16 +83,6 @@
   <sub>Wed 23 Dec 2026 &middot; Ryan Weber</sub>
   <br><br>
   <sub>SpaceX has done something no one else has: brought back all stages of an orbital-class…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/08/Gy7aFPMXMAAkg8X-498x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Launch Preview: Falcon 9, Soyuz, and Electron to launch during penultimate week of 2026 highlighted by Starship</a></b>
-  <br>
-  <sub>Tue 22 Dec 2026 &middot; Justin Davenport</sub>
-  <br><br>
-  <sub>In the next-to-last week of 2026, launch providers plan to launch from various sites in…</sub>
 </td>
 </tr>
 </table>
@@ -159,5 +159,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Sun 27 Dec 2026 at 15:08 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 04:49 UTC</sub></p>
 <!-- updated:end -->
