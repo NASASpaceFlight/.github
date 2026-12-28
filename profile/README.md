@@ -95,23 +95,6 @@
 <!-- launches:start -->
 <table align="center">
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/Vega-C.webp" alt="Vega C" width="88"></td>
-<td valign="middle">
-  <b>IRIDE-NIMBUS-SAR 1 to 6</b>
-  <br>
-  <sub>Avio &middot; Vega C</sub>
-  <br>
-  <sub>ELV (ELA-1), Guiana Space Centre, French Guiana, France</sub>
-  <br>
-  <sub><b>Mon 28 Dec 2026</b> &middot; 09:44 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.youtube.com/watch?v=bWJNVIyAQ1U">Watch</a></sub>
-</td>
-</tr>
-<tr>
 <td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
 <td valign="middle">
   <b><a href="https://nextspaceflight.com/launches/details/8340">USSF-494</a></b>
@@ -145,6 +128,21 @@
   <sub><a href="https://www.spacex.com/launches/sl-15-19">Watch</a></sub>
 </td>
 </tr>
+<tr>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/c57333143f08c90d88ff0af878f784ad.webp" alt="H3" width="88"></td>
+<td valign="middle">
+  <b>IGS-Optical Time Diversification-1</b>
+  <br>
+  <sub>Mitsubishi Heavy Industries &middot; H3</sub>
+  <br>
+  <sub>LA-Y2, Tanegashima Space Center, Japan</sub>
+  <br>
+  <sub><b>Sun 10 Jan 2027</b> &middot; 23:00 UTC &middot; window 23:00&ndash;01:00 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+</td>
+</tr>
 </table>
 
 <p align="center">
@@ -159,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 04:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 09:49 UTC</sub></p>
 <!-- updated:end -->
