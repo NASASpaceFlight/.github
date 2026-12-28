@@ -66,13 +66,13 @@
 </td>
 </tr>
 <tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753-481x350.jpg" alt="" width="200"></a></td>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-21-05-02-050-525x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/">SLS Short Stack primed for 39B testing ahead of Artemis III</a></b>
   <br>
   <sub>Mon 28 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
-  <sub>NASA plans to roll the Artemis III Space Launch System (SLS) rocket out to Launch…</sub>
+  <sub>NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad…</sub>
 </td>
 </tr>
 <tr>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 16:49 UTC</sub></p>
+<p align="center"><sub>Last Updated: Mon 28 Dec 2026 at 21:08 UTC</sub></p>
 <!-- updated:end -->
