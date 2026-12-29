@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122926/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2025/05/julia-streak-3-525x350.jpg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122926/">Launch Preview: Vega C, Falcon 9 close out 2026 and open 2027</a></b>
+  <br>
+  <sub>Tue 29 Dec 2026 &middot; Haygen Warren</sub>
+  <br><br>
+  <sub>The final days of 2026 will see a quiet launch manifest, with only three launches…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-630x343.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/">Avio’s Vega C launches all-Italian radar constellation</a></b>
@@ -73,16 +83,6 @@
   <sub>Mon 28 Dec 2026 &middot; Chris Bergin</sub>
   <br><br>
   <sub>NASA has rolled the Artemis III Space Launch System (SLS) rocket out to Launch Pad…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C-622x350.jpeg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/">NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration</a></b>
-  <br>
-  <sub>Thu 24 Dec 2026 &middot; Justin Davenport</sub>
-  <br><br>
-  <sub>To cap off 2026, a year that brought significant changes to NASA’s human exploration plans…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 29 Dec 2026 at 12:28 UTC</sub></p>
+<p align="center"><sub>Last Updated: Tue 29 Dec 2026 at 17:08 UTC</sub></p>
 <!-- updated:end -->
