@@ -112,6 +112,23 @@
 </td>
 </tr>
 <tr>
+<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td valign="middle">
+  <b><a href="https://nextspaceflight.com/launches/details/8340">USSF-494</a></b>
+  <br>
+  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <br>
+  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <br>
+  <sub><b>Mon 4 Jan 2027</b> &middot; 00:11 UTC &middot; window 00:11&ndash;04:11 UTC</sub>
+</td>
+<td width="130" align="center" valign="middle">
+  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/ussf494">Watch</a> &middot; <a href="https://www.nasaspaceflight.com/2026/12/launch-preview-122226/">Preview</a></sub>
+</td>
+</tr>
+<tr>
 <td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/c57333143f08c90d88ff0af878f784ad.webp" alt="H3" width="88"></td>
 <td valign="middle">
   <b>IGS-Optical Time Diversification-1</b>
@@ -124,23 +141,6 @@
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-</td>
-</tr>
-<tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
-<td valign="middle">
-  <b>NROL-159</b>
-  <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
-  <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
-  <br>
-  <sub><b>Tue 12 Jan 2027</b> &middot; 18:20 UTC &middot; window 18:20&ndash;18:50 UTC</sub>
-</td>
-<td width="130" align="center" valign="middle">
-  <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
-  <br>
-  <sub><a href="https://www.spacex.com/launches/nrol159">Watch</a></sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Tue 29 Dec 2026 at 23:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Wed 30 Dec 2026 at 00:24 UTC</sub></p>
 <!-- updated:end -->
