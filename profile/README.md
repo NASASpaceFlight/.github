@@ -103,10 +103,12 @@
   <br>
   <sub>SLC-40, Cape Canaveral SFS, Florida, USA</sub>
   <br>
-  <sub><b>Thu 7 Jan 2027</b> &middot; 23:59 UTC &middot; window 23:59&ndash;03:06 UTC</sub>
+  <sub><b>Thu 7 Jan 2027</b> &middot; 23:59 UTC &middot; window 23:59&ndash;04:10 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
+  <br>
+  <sub><a href="https://www.spacex.com/launches/lf-05">Watch</a></sub>
 </td>
 </tr>
 <tr>
@@ -155,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 17:08 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 17:19 UTC</sub></p>
 <!-- updated:end -->
