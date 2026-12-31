@@ -103,7 +103,7 @@
   <br>
   <sub>SLC-40, Cape Canaveral SFS, Florida, USA</sub>
   <br>
-  <sub><b>Thu 7 Jan 2027</b> &middot; 23:49 UTC &middot; window 23:49&ndash;03:06 UTC</sub>
+  <sub><b>Thu 7 Jan 2027</b> &middot; 23:59 UTC &middot; window 23:59&ndash;03:06 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -127,15 +127,15 @@
 </td>
 </tr>
 <tr>
-<td width="110" align="center" valign="middle"><img src="https://raw.githubusercontent.com/NASASpaceflight/.github/main/assets/nxf_default.jpg" alt="Falcon 9 Block 5" width="88"></td>
+<td width="110" align="center" valign="middle"><img src="https://media.nextspaceflight.com/media/rockets/c57333143f08c90d88ff0af878f784ad.webp" alt="H3" width="88"></td>
 <td valign="middle">
-  <b>USSF-xxx (&quot;R-10&quot;)</b>
+  <b>IGS-Optical Time Diversification-1</b>
   <br>
-  <sub>SpaceX &middot; Falcon 9 Block 5</sub>
+  <sub>Mitsubishi Heavy Industries &middot; H3</sub>
   <br>
-  <sub>SLC-4E, Vandenberg SFB, California, USA</sub>
+  <sub>LA-Y2, Tanegashima Space Center, Japan</sub>
   <br>
-  <sub><b>Sun 10 Jan 2027</b> &middot; 02:45 UTC &middot; window 02:45&ndash;06:45 UTC</sub>
+  <sub><b>Sun 10 Jan 2027</b> &middot; 23:00 UTC &middot; window 23:00&ndash;01:00 UTC</sub>
 </td>
 <td width="130" align="center" valign="middle">
   <img src="https://img.shields.io/badge/Go-7ed47e?style=flat-square" alt="Go" height="20">
@@ -155,5 +155,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 10:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 17:08 UTC</sub></p>
 <!-- updated:end -->
