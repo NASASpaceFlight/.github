@@ -56,6 +56,16 @@
 <!-- articles:start -->
 <table>
 <tr>
+<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_3671-525x350.jpeg" alt="" width="200"></a></td>
+<td valign="middle">
+  <b><a href="https://www.nasaspaceflight.com/2026/12/iss-roundup-123126/">Experiments, Dragon relocation, and repair EVAs keep Expedition 75 busy in December</a></b>
+  <br>
+  <sub>Thu 31 Dec 2026 &middot; Eleanor Day</sub>
+  <br><br>
+  <sub>December aboard the International Space Station was expected to wind down with routine cargo unpacking,…</sub>
+</td>
+</tr>
+<tr>
 <td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365-595x350.jpg" alt="" width="200"></a></td>
 <td valign="middle">
   <b><a href="https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/">SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space</a></b>
@@ -73,16 +83,6 @@
   <sub>Tue 29 Dec 2026 &middot; Haygen Warren</sub>
   <br><br>
   <sub>The final days of 2026 will see a quiet launch manifest, with only three launches…</sub>
-</td>
-</tr>
-<tr>
-<td width="220" align="center" valign="middle"><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/"><img src="https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-630x343.jpg" alt="" width="200"></a></td>
-<td valign="middle">
-  <b><a href="https://www.nasaspaceflight.com/2026/12/vega-c-iride/">Avio’s Vega C launches all-Italian radar constellation</a></b>
-  <br>
-  <sub>Mon 28 Dec 2026 &middot; Martin Smith</sub>
-  <br><br>
-  <sub>Italian rocket manufacturer Avio has deployed six Italian-made satellites into orbit on its third Vega…</sub>
 </td>
 </tr>
 </table>
@@ -157,5 +157,5 @@
 <br>
 
 <!-- updated:start -->
-<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 17:19 UTC</sub></p>
+<p align="center"><sub>Last Updated: Thu 31 Dec 2026 at 22:35 UTC</sub></p>
 <!-- updated:end -->
